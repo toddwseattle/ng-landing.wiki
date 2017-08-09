@@ -1,7 +1,16 @@
-# What we did last week
-  - Attempted to use angular universal to do a landing page, falling back.
-  - experimented with a few different github add-ons for project management
-# What we plan to do next week
-  - 
-# help we need
+# What were your team’s deliverables for this week? *
+Your answer
 
+# What was accomplished? *
+Your answer
+
+# Who did what? List each team member’s contribution for the week. *
+Your answer
+
+# What was one thing your team learned? *
+Your answer
+
+# What was one stumbling block your team encountered? *
+Your answer
+
+# What are your team’s tasks for next week? *
